@@ -13,6 +13,7 @@ Flutter · Dart · Provider · just_audio · audio_service · Firebase
 ![Android](https://img.shields.io/badge/Android-3DDC84?logo=android&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?logo=firebase&logoColor=black)
 ![Audio](https://img.shields.io/badge/Audio-just__audio%20%2B%20audio__service-7C4DFF)
+![For sale](https://img.shields.io/badge/Product-For%20sale-7C4DFF)
 
 <table>
   <tr>
@@ -46,6 +47,14 @@ The product is one long-running audio session, so most of the engineering is abo
 <p align="center">
   <img src="assets/diagrams/audio-pipeline.svg" alt="Audio pipeline: sound catalog, cache lookup, remote fetch with background prefetch, a single-item-loop player engine, volume and fades, and output, controlled by a media session service, an audio session handler and a sleep timer" width="900" />
 </p>
+
+<!-- fw-sale:start -->
+## Reach & Availability
+
+| | |
+|---|---|
+| **Product sale** | This is a Future Watch product and it is **available to buy or license** for your own business. [Ask about buying QuietFan](https://futurewatch.co/contact?type=product&ref=quietfan) or email [rehan@futurewatch.co](mailto:rehan@futurewatch.co). |
+<!-- fw-sale:end -->
 
 ## Product at a Glance
 
